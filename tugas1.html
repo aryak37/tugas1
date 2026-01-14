@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script></script>
+</head>
+<body>
+    <!-- tiap kali selesai ngerjain nomer, ngebuat <h2 id="number1"></h2> lagi
+     tapi namanya harus ganti: number1 sudah ganti ke number 2-->
+    <h2 id="number1"></h2>
+    <h2 id="number2"></h2>
+    <h2 id="number3"></h2>
+    <script>
+        //number 1
+        let nama = "Aryak";
+        let umur = 15;
+        let student = true;
+
+
+        //number 2 
+        let a = 10;
+        let b = 5;
+        //aritmatika
+        let tambah = a + b;
+        let kurang = a - b;
+        let kali = a * b;
+        let bagi = a / b;
+
+
+        //number 3
+        let score = 80; 
+
+        if (score >= 75) {
+         console.log("Lulus");
+        } else {
+           console.log("Tidak Lulus");
+        }
+
+        //output html
+        document.getElementById("number1").innerHTML = "Nama saya " + nama;
+        document.getElementById("number1").innerHTML += "<br>Umur saya " + umur;
+        document.getElementById("number1").innerHTML += "<br>Status siswa : " + student;
+        document.getElementById("number2").innerHTML = "Hasil tambah: " + tambah;
+        document.getElementById("number2").innerHTML += "<br>Hasil kurang: " + kurang;
+        document.getElementById("number2").innerHTML += "<br>Hasil kali: " + kali;
+        document.getElementById("number2").innerHTML += "<br>Hasil bagi: " + bagi;
+        document.getElementById("number3").innerHTML = "Score: " + score;
+    </script>
+</body>
+</html>
